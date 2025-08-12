@@ -1,0 +1,53 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: sans-serif;
+  letter-spacing: 2px;
+  color: #504f4f;
+}
+
+body {
+  overflow-x: hidden;
+  height: 100%;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  object-fit: cover;
+}
+
+.container {
+  max-width: 1140px;
+  margin: auto;
+}
+
+section {
+  padding: 0 20px;
+}
+
+@mixin flex($direction, $justify, $align, $wrap, $t_al, $gap, $p, $m) {
+  display: flex;
+  flex-direction: $direction;
+  justify-content: $justify;
+  align-items: $align;
+  flex-wrap: $wrap;
+  text-align: $t_al;
+  gap: $gap;
+  padding: $p;
+  margin: $m;
+}
+
+$orange: #f3b01b;

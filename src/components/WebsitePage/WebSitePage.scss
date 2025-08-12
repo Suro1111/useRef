@@ -1,0 +1,15 @@
+@import "../../assets/global/global.scss";
+
+.webBox {
+  @include flex(row, flex-start, flex-end, nowrap, unset, 10px, 0, 0);
+  a {
+    border: 2px solid #000;
+    width: 35px;
+    height: 35px;
+    border-radius: 10px;
+    @include flex(row, center, center, nowrap, unset, 0, 0, 0);
+    i {
+      color: #000;
+    }
+  }
+}

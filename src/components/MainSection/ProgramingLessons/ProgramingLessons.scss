@@ -1,0 +1,92 @@
+@import "../../../assets/global/global.scss";
+
+#programingLessons {
+  background: #fbfbfb;
+  padding: 80px 20px 40px 20px;
+  .containerBlock {
+    h2 {
+      @media all and (max-width: 1024px) {
+        font-size: 1.5em;
+      }
+    }
+  }
+  .parentBox {
+    @include flex(row, space-between, center, nowrap, unset, 10px, 0, 0);
+    .boxSlider {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      position: relative;
+      padding: 40px 0 80px 0;
+      .display {
+        @include flex(
+          column,
+          center,
+          center,
+          nowrap,
+          center,
+          20px,
+          30px 0 0 0,
+          0
+        );
+        background: #fff;
+        max-width: 100%;
+        width: 100%;
+        border-radius: 30px;
+        box-shadow: 0 0 10px rgb(211, 208, 208);
+        .orange {
+          color: $orange;
+        }
+        .lesson {
+          font-weight: normal;
+        }
+        img {
+          height: 60px;
+        }
+        .itemBox {
+          @include flex(
+            row,
+            space-between,
+            center,
+            nowrap,
+            unset,
+            10px,
+            15px 10px,
+            0
+          );
+          width: 100%;
+          border-top: 1px solid #cfcdcd;
+          font-size: 12px;
+        }
+      }
+      .radio {
+        position: absolute;
+        bottom: 3%;
+        left: 0;
+        width: 100%;
+        text-align: center;
+        input {
+          margin: 5px;
+          cursor: pointer;
+          accent-color: $orange;
+          width: 15px;
+          height: 15px;
+          appearance: none;
+          border-radius: 50%;
+          border: 2px solid $orange;
+          transition: 1s;
+          &:checked, &:hover {
+            background: $orange;
+          }
+        }
+      }
+    }
+    .lessonsImg {
+      max-width: 500px;
+      @media all and (max-width: 1024px) {
+        display: none;
+      }
+    }
+  }
+}

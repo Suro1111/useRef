@@ -1,0 +1,15 @@
+@import "../../../../assets/global/global.scss";
+
+
+.viewButton {
+    border: 1px solid grey;
+    border-radius: 20px;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: .4s;
+    &:hover {
+        border-color: $orange;
+        background: $orange;
+        color: #fff;
+    }
+}

@@ -1,0 +1,53 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: sans-serif;
+  letter-spacing: 2px;
+  color: #504f4f;
+}
+
+body {
+  overflow-x: hidden;
+  height: 100%;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.container {
+  max-width: 1140px;
+  margin: auto;
+}
+
+section {
+  padding: 0 20px;
+}
+
+.viewButton {
+  border: 1px solid grey;
+  border-radius: 20px;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: 0.4s;
+}
+.viewButton:hover {
+  border-color: #f3b01b;
+  background: #f3b01b;
+  color: #fff;
+}/*# sourceMappingURL=ViewButton.css.map */

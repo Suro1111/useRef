@@ -1,0 +1,30 @@
+@import "../../../assets/global/global.scss";
+
+ul {
+  @include flex(row, center, center, nowrap, unset, 0, 0, 0);
+  li  {
+    position: relative;
+    padding: 30px 20px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    &::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: #f3b01b;
+      transition: 0.3s;
+    }
+    &:hover {
+      &::after {
+        width: 100%;
+        transition: 0.4s;
+      }
+    }
+  }
+  @media all and (max-width: 1024px) {
+    display: none;
+  }
+}

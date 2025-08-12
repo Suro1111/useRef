@@ -1,0 +1,19 @@
+@import "../../assets/global/global.scss";
+
+.containerBlock {
+    @include flex(column, unset, unset, nowrap, unset, 15px, 20px 0, 0);
+    h2 {
+        font: normal 30px sans-serif;
+        strong {
+            color: #000;
+        }
+    }
+    .borderOrange {
+        width: 50px;
+        height: 2px;
+        background: $orange;
+    }
+    @media all and (max-width: 1024px) {
+         @include flex(column, unset, center, nowrap, center, 15px, 20px 0, 0);
+    }
+}

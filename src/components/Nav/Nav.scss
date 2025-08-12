@@ -1,0 +1,36 @@
+@import "../../assets/global/global.scss";
+
+nav {
+  background: #fff;
+  white-space: nowrap;
+  position: sticky;
+  top: 0;
+  z-index: 99;
+  box-shadow: 0 0 5px #80808037;
+  .navBlock {
+    @include flex(row, space-between, center, nowrap, unset, 10px, 0, 0);
+    .logo img {
+      height: 30px;
+    }
+    .hamburger {
+      display: none;
+      height: 20px;
+      cursor: pointer;
+    }
+  }
+}
+
+@media all and (max-width: 1024px) {
+  nav {
+    padding: 20px;
+    .navBlock {
+    @include flex(row, space-between, center, nowrap, unset, 10px, 0, 0);
+    .registerOrange {
+      display: none;
+    }
+    .hamburger {
+      display: block;
+    }
+    }
+  }
+}

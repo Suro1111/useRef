@@ -1,0 +1,55 @@
+@import "../../assets/global/global.scss";
+.modal {
+  background: #0000004b;
+  color: #fff;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  transition: all 1s;
+  @include flex(row, center, center, nowrap, center, 0, 0, 0);
+}
+
+form {
+  max-width: 400px;
+  position: relative;
+  color: #fff;
+  @include flex(column, center, center, nowrap, center, 0, 0, 0);
+  box-shadow: 0 0 35px #fff;
+  .close {
+    cursor: pointer;
+    position: absolute;
+    top: 3%;
+    right: 3%;
+  }
+  .image {
+    width: 100%;
+    background: #ffda3a;
+    padding: 30px 60px;
+
+    @include flex(row, center, center, nowrap, center, 0, 0, 0);
+    img {
+      width: 50%;
+      height: 50%;
+      object-fit: contain;
+    }
+  }
+  .boxModal {
+    background: #000;
+    width: 100%;
+    @include flex(column, center, center, nowrap, center, 20px, 20px, 0);
+    input {
+      width: 80%;
+      padding: 10px;
+      border-radius: 10px;
+      border: 0;
+      outline: none;
+      margin: auto;
+      &:last-child {
+        margin-bottom: 20px;
+      }
+    }
+  }
+}

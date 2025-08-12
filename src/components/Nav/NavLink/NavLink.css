@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: sans-serif;
+  letter-spacing: 2px;
+  color: #504f4f;
+}
+
+body {
+  overflow-x: hidden;
+  height: 100%;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.container {
+  max-width: 1140px;
+  margin: auto;
+}
+
+section {
+  padding: 0 20px;
+}
+
+ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  text-align: unset;
+  gap: 0;
+  padding: 0;
+  margin: 0;
+}
+ul li {
+  position: relative;
+  padding: 30px 20px;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+ul li::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #f3b01b;
+  transition: 0.3s;
+}
+ul li:hover::after {
+  width: 100%;
+  transition: 0.4s;
+}
+@media all and (max-width: 1024px) {
+  ul {
+    display: none;
+  }
+}/*# sourceMappingURL=NavLink.css.map */

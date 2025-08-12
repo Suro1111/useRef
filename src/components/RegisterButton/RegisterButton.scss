@@ -1,0 +1,16 @@
+@import "../../assets/global/global.scss";
+
+.registerOrange {
+    border: 2px solid #f3b01b;
+    background: #f3b01b;
+    padding: 10px 20px;
+    border-radius: 35px;
+    cursor: pointer;
+    color: #fff;
+    transition: .4s;
+    user-select: none;
+    &:hover {
+        background: #fff;
+        color: #000;
+    }
+}

@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: sans-serif;
+  letter-spacing: 2px;
+  color: #504f4f;
+}
+
+body {
+  overflow-x: hidden;
+  height: 100%;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.container {
+  max-width: 1140px;
+  margin: auto;
+}
+
+section {
+  padding: 0 20px;
+}
+
+#advantage {
+  text-align: center;
+}
+#advantage .containerBlock {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  text-align: center;
+  gap: 20px;
+  padding: 80px 0;
+  margin: 0;
+}
+@media all and (max-width: 1024px) {
+  #advantage .containerBlock h2 {
+    font-size: 1.5em;
+  }
+}
+#advantage .containerBox {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  text-align: center;
+  gap: 20px;
+  padding: 0 0 20px 0;
+  margin: 0;
+}
+@media all and (max-width: 1024px) {
+  #advantage .containerBox {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    text-align: center;
+    gap: 20px;
+    padding: 0 0 20px 0;
+    margin: 0;
+  }
+}
+#advantage .containerBox .box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: unset;
+  align-items: unset;
+  flex-wrap: unset;
+  text-align: unset;
+  gap: 18px;
+  padding: 0;
+  margin: 0;
+}
+#advantage .containerBox .box .item {
+  box-shadow: 0 0 5px rgb(230, 228, 228);
+  padding: 15px 0;
+  width: 100%;
+  border-radius: 30px;
+  position: relative;
+  overflow: hidden;
+  transition: max-height 1s;
+  cursor: pointer;
+}
+#advantage .containerBox .box .item .childBox {
+  display: flex;
+  flex-direction: row;
+  justify-content: unset;
+  align-items: center;
+  flex-wrap: unset;
+  text-align: unset;
+  gap: 10px;
+  padding: 1px 5px 0px 10px;
+  margin: 0;
+}
+#advantage .containerBox .box .item .childBox i {
+  color: #f3b01b;
+  font-size: 25px;
+}
+#advantage .containerBox .box .item .childBox h3 {
+  font: normal 16px sans-serif;
+}
+#advantage .containerBox .box .item .arrow {
+  position: absolute;
+  right: 2%;
+  top: 20px;
+}
+#advantage .containerBox .box .item .textInfo {
+  border-top: 1px solid #dfdfdf;
+  margin-top: 20px;
+  padding: 20px 10px;
+  text-align: start;
+}
+#advantage .containerBox .box .item.open {
+  max-height: 200px;
+}
+#advantage .containerBox .box .item.close {
+  max-height: 60px;
+}
+#advantage .registerOrange {
+  display: inline-block;
+  margin: 40px 0;
+}/*# sourceMappingURL=Advantage.css.map */

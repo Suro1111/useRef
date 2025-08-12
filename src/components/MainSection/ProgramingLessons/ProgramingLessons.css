@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: sans-serif;
+  letter-spacing: 2px;
+  color: #504f4f;
+}
+
+body {
+  overflow-x: hidden;
+  height: 100%;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.container {
+  max-width: 1140px;
+  margin: auto;
+}
+
+section {
+  padding: 0 20px;
+}
+
+#programingLessons {
+  background: #fbfbfb;
+  padding: 80px 20px 40px 20px;
+}
+@media all and (max-width: 1024px) {
+  #programingLessons .containerBlock h2 {
+    font-size: 1.5em;
+  }
+}
+#programingLessons .parentBox {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: nowrap;
+  text-align: unset;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+}
+#programingLessons .parentBox .boxSlider {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  position: relative;
+  padding: 40px 0 80px 0;
+}
+#programingLessons .parentBox .boxSlider .display {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  text-align: center;
+  gap: 20px;
+  padding: 30px 0 0 0;
+  margin: 0;
+  background: #fff;
+  max-width: 100%;
+  width: 100%;
+  border-radius: 30px;
+  box-shadow: 0 0 10px rgb(211, 208, 208);
+}
+#programingLessons .parentBox .boxSlider .display .orange {
+  color: #f3b01b;
+}
+#programingLessons .parentBox .boxSlider .display .lesson {
+  font-weight: normal;
+}
+#programingLessons .parentBox .boxSlider .display img {
+  height: 60px;
+}
+#programingLessons .parentBox .boxSlider .display .itemBox {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: nowrap;
+  text-align: unset;
+  gap: 10px;
+  padding: 15px 10px;
+  margin: 0;
+  width: 100%;
+  border-top: 1px solid #cfcdcd;
+  font-size: 12px;
+}
+#programingLessons .parentBox .boxSlider .radio {
+  position: absolute;
+  bottom: 3%;
+  left: 0;
+  width: 100%;
+  text-align: center;
+}
+#programingLessons .parentBox .boxSlider .radio input {
+  margin: 5px;
+  cursor: pointer;
+  accent-color: #f3b01b;
+  width: 15px;
+  height: 15px;
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+  border-radius: 50%;
+  border: 2px solid #f3b01b;
+  transition: 1s;
+}
+#programingLessons .parentBox .boxSlider .radio input:checked, #programingLessons .parentBox .boxSlider .radio input:hover {
+  background: #f3b01b;
+}
+#programingLessons .parentBox .lessonsImg {
+  max-width: 500px;
+}
+@media all and (max-width: 1024px) {
+  #programingLessons .parentBox .lessonsImg {
+    display: none;
+  }
+}/*# sourceMappingURL=ProgramingLessons.css.map */
